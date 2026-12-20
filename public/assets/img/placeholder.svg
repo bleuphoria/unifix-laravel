@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200" fill="none">
+  <rect width="300" height="200" fill="#F0EFEA"/>
+  <rect x="0.5" y="0.5" width="299" height="199" stroke="#E3E0D8"/>
+  <path d="M150 78C141.716 78 135 84.7157 135 93C135 101.284 141.716 108 150 108C158.284 108 165 101.284 165 93C165 84.7157 158.284 78 150 78ZM150 84C154.971 84 159 88.0294 159 93C159 97.9706 154.971 102 150 102C145.029 102 141 97.9706 141 93C141 88.0294 145.029 84 150 84Z" fill="#8A9BB5"/>
+  <path d="M118 132L138 108L152 122L168 98L182 132H118Z" fill="#CBD5E1"/>
+  <text x="150" y="156" text-anchor="middle" font-family="'IBM Plex Sans', sans-serif" font-size="12" font-weight="500" fill="#7E8794">No Image Available</text>
+</svg>
